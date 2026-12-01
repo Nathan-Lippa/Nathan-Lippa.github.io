@@ -802,7 +802,8 @@
                 On the note of applicability, I think that another improvement that could be made 
                 would be the ability to do live input. However, there might be some issues regarding delay, as 
                 an 1025-tap FIR filter at 44.1kHz has a delay of 512 samples, and thus 11.61ms, which is 
-                audibly perceptible. In this scenario, it might be worth investigating the tradeoff between 
+                audibly perceptible. Thus, if the user were to change the filter at any point during live input,
+                they would experience this delay. In this scenario, it might be worth investigating the tradeoff between 
                 the exact frequency response offered by finite impulse response filters and the computational 
                 speed offered by infinite impulse response filters. 
             </p>
