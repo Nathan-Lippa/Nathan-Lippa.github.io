@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan Lippa - Portfolio</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+            color: #333;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 2rem;
+        }
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-color: #eee;
+            object-fit: cover;
+        }
+        h1, h2, h3 { color: #111; }
+        a { color: #0056b3; text-decoration: none; }
+      
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+        }
+        a:hover { text-decoration: underline; }
+        .project {
+            margin-bottom: 0; 
+            padding: 1rem;
+            border: 1px solid #eee;
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+        }
+        footer {
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            color: #666;
+            border-top: 1px solid #ccc;
+            padding-top: 1rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="picture of me for website.png" alt="Nathan Lippa" class="profile-pic">
+        <div>
+            <h1>Nathan Lippa</h1>
+            <p><strong>Undergraduate Physics and Musical Science & Technology Student</strong></p>
+            <p>This is my website with some some of my projects.</p>
+            <p>
+                <a href="mailto:nathan.lippa@mail.mcgill.ca">Email</a> |
+                <a href="https://github.com/Nathan-Lippa">GitHub</a>
+            </p>
+        </div>
+    </header>
+
+    <main>
+        <section id="projects">
+            <h2><a href="index.html">Projects </a> | Publications | 
+              <a href="artistic-endeavours.html">Artistic Endeavours</h2>
+          <div class="project-grid">
+            <div class="project">
+              <h3>Academic</h3>
+              <h4>Transmission Surface Plasmon Resonance Imaging of Holographic Lens Gratings</h4>
+              <p>Coming soon!</p>
+            </div>
+            <div class="project">
+              <h3>Other</h3>
+              <h4><a href="https://issuu.com/mcgill_tribune/docs/the_tribune_volume_46_issue_9">
+              A 2026 hip-hop retrospective</a></h4>
+              <p>Published on page 10 in The Tribune, Volume 46, Issue 9 by the Société de Publication de la Tribune,
+              a student-run society of McGill University.</p>
+              <h4><a href="https://issuu.com/mcgill_tribune/docs/the_tribune_volume_46_issue_2">
+              Beaneath SoundCloud's internet rap underground: new wave ambient plugg</a></h4>
+              <p>Published on page 10 in The Tribune, Volume 46, Issue 2 by the Société de Publication de la Tribune,
+              a student-run society of McGill University.
+              </p>
+            </div>
+          </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nathan Lippa.</p>
+    </footer>
+</body>
+</html>
